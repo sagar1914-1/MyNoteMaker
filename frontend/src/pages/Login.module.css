@@ -1,0 +1,527 @@
+
+/* ================================
+   PAGE BACKGROUND
+================================ */
+
+.page {
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  background: #f5f6fa;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 35px 20px;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* ================================
+   MAIN CONTAINER
+================================ */
+
+.loginContainer {
+  width: 100%;
+  max-width: 1050px;
+  min-height: 620px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  background: #ffffff;
+  border-radius: 22px;
+  overflow: hidden;
+
+  box-shadow: 0 15px 50px rgba(35, 34, 70, 0.09);
+  border: 1px solid #eeedf4;
+}
+
+/* ================================
+   LEFT BRANDING PANEL
+================================ */
+
+.brandPanel {
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 42px;
+  color: white;
+
+  background: linear-gradient(
+    145deg,
+    #33245e 0%,
+    #55418d 55%,
+    #7659c9 100%
+  );
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 21px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.brandIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #ffffff;
+  color: #7055c9;
+
+  font-size: 23px;
+  font-weight: 850;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.brandContent {
+  position: relative;
+  z-index: 2;
+  margin: 55px 0;
+}
+
+.brandLabel {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #d4c8ff;
+}
+
+.brandContent h1 {
+  font-size: clamp(34px, 4vw, 46px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin: 20px 0;
+  color: #ffffff;
+}
+
+.brandContent p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #e1dafa;
+  max-width: 340px;
+  margin-bottom: 30px;
+}
+
+.featureList {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #f0ecff;
+}
+
+.feature span {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.brandFooter {
+  position: relative;
+  z-index: 2;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  color: #c9bdf3;
+}
+
+/* Decorative circles */
+
+.decorCircle {
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  right: -120px;
+  top: 80px;
+}
+
+.decorCircleTwo {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  right: -70px;
+  top: 120px;
+}
+
+/* ================================
+   RIGHT FORM PANEL
+================================ */
+
+.formPanel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  padding: 55px;
+}
+
+.formContent {
+  width: 100%;
+  max-width: 370px;
+}
+
+/* Welcome heading */
+
+.welcomeText {
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  color: #8068c8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.welcomeText h2 {
+  color: #25243b;
+  font-size: 29px;
+  letter-spacing: -0.8px;
+  margin: 12px 0 9px;
+}
+
+.welcomeText p {
+  color: #9698a9;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ================================
+   FORM INPUTS
+================================ */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.formGroup label {
+  color: #45445b;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.passwordLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inputField {
+  width: 100%;
+  height: 48px;
+  box-sizing: border-box;
+
+  padding: 0 14px;
+
+  border: 1px solid #e5e5ed;
+  border-radius: 9px;
+
+  background: #fafafd;
+  color: #333348;
+
+  font-size: 13px;
+  font-family: inherit;
+
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.inputField::placeholder {
+  color: #b0b0bd;
+}
+
+.inputField:focus {
+  background: #ffffff;
+  border-color: #9179d8;
+  box-shadow: 0 0 0 3px rgba(112, 85, 201, 0.09);
+}
+
+/* Password visibility */
+
+.passwordWrapper {
+  position: relative;
+}
+
+.passwordWrapper .inputField {
+  padding-right: 65px;
+}
+
+.showPassword {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  border: none;
+  background: transparent;
+  color: #7659ca;
+
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.showPassword:hover {
+  color: #4e359c;
+}
+
+/* ================================
+   SUBMIT BUTTON
+================================ */
+
+.submitButton {
+  width: 100%;
+  height: 49px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: linear-gradient(110deg, #7055c9, #8b6ddd);
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 700;
+  font-family: inherit;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  margin-top: 5px;
+}
+
+.submitButton:hover:not(:disabled) {
+  background: linear-gradient(110deg, #5e43b3, #7659c9);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 17px rgba(112, 85, 201, 0.23);
+}
+
+.submitButton:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.submitButton span {
+  font-size: 19px;
+}
+
+/* ================================
+   ERROR MESSAGE
+================================ */
+
+.errorMessage {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 12px;
+  margin-bottom: 20px;
+
+  background: #fff1f2;
+  border: 1px solid #f7d9de;
+  border-radius: 8px;
+
+  color: #c63d53;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.errorMessage span {
+  width: 19px;
+  height: 19px;
+  min-width: 19px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #f9d9df;
+  font-weight: bold;
+}
+
+/* ================================
+   REGISTER LINK
+================================ */
+
+.registerText {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+
+  margin-top: 28px;
+
+  font-size: 12px;
+  color: #9293a3;
+}
+
+.registerText a {
+  color: #7659ca;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.registerText a:hover {
+  color: #4e359c;
+  text-decoration: underline;
+}
+
+/* Security message */
+
+.securityText {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+
+  margin-top: 35px;
+
+  color: #a0a1b0;
+  font-size: 10px;
+}
+
+/* Mobile brand */
+
+.mobileBrand {
+  display: none;
+}
+
+/* Bottom text */
+
+.bottomText {
+  margin-top: 22px;
+  color: #a0a1b0;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 850px) {
+  .loginContainer {
+    max-width: 650px;
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .brandPanel {
+    padding: 30px;
+  }
+
+  .formPanel {
+    padding: 35px;
+  }
+
+  .brandContent h1 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 650px) {
+  .page {
+    padding: 20px 14px;
+  }
+
+  .loginContainer {
+    max-width: 430px;
+    min-height: auto;
+    grid-template-columns: 1fr;
+    border-radius: 16px;
+  }
+
+  .brandPanel {
+    display: none;
+  }
+
+  .formPanel {
+    padding: 35px 25px;
+  }
+
+  .mobileBrand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 35px;
+
+    color: #7055c9;
+    font-size: 19px;
+    font-weight: 800;
+  }
+
+  .mobileBrand .brandIcon {
+    background: linear-gradient(135deg, #7055c9, #967be0);
+    color: #ffffff;
+  }
+
+  .welcomeText h2 {
+    font-size: 26px;
+  }
+
+  .bottomText {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 380px) {
+  .formPanel {
+    padding: 28px 19px;
+  }
+
+  .welcomeText h2 {
+    font-size: 23px;
+  }
+}

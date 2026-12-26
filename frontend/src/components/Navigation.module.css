@@ -1,0 +1,183 @@
+
+.nav {
+  width: 100%;
+  min-height: 76px;
+  padding: 0 5%;
+  box-sizing: border-box;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeF3;
+  box-shadow: 0 2px 12px rgba(30, 30, 60, 0.04);
+
+  position: relative;
+  z-index: 10;
+}
+
+/* Logo and brand */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  text-decoration: none;
+  color: inherit;
+}
+
+.logoIcon {
+  width: 39px;
+  height: 39px;
+  border-radius: 11px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, #ff8a36, #ed5900);
+  color: white;
+
+  font-size: 22px;
+  font-weight: 800;
+
+  box-shadow: 0 4px 10px rgba(255, 102, 0, 0.2);
+}
+
+.title {
+  margin: 0;
+  padding: 0;
+
+  font-size: 21px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+
+  color: #f26a16;
+  white-space: nowrap;
+}
+
+/* Navigation list */
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navList li {
+  margin: 0;
+  padding: 0;
+}
+
+/* Home link */
+
+.listItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 15px;
+  border-radius: 9px;
+
+  text-decoration: none;
+  color: #44445a;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: all 0.2s ease;
+}
+
+.listItem:hover {
+  background: #fff4ec;
+  color: #ed650e;
+}
+
+/* Profile link */
+
+.profileLink {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 9px 15px;
+  border-radius: 9px;
+
+  background: #f7f5fc;
+  border: 1px solid #eeeaf7;
+
+  text-decoration: none;
+  color: #45415c;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: all 0.2s ease;
+}
+
+.profileLink:hover {
+  background: #eee8ff;
+  color: #7045c5;
+  border-color: #ddd2ff;
+}
+
+.listItem svg,
+.profileLink svg {
+  font-size: 19px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+  .nav {
+    min-height: 66px;
+    padding: 0 15px;
+  }
+
+  .logo {
+    gap: 8px;
+  }
+
+  .logoIcon {
+    width: 34px;
+    height: 34px;
+    font-size: 19px;
+  }
+
+  .title {
+    font-size: 16px;
+    letter-spacing: -0.4px;
+  }
+
+  .navList {
+    gap: 5px;
+  }
+
+  .listItem,
+  .profileLink {
+    padding: 9px;
+    gap: 5px;
+    font-size: 12px;
+  }
+
+  .listItem svg,
+  .profileLink svg {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .title {
+    font-size: 14px;
+  }
+
+  .nav {
+    padding: 0 10px;
+  }
+}
